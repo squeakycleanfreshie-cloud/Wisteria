@@ -1,1 +1,30 @@
 # Wisteria
+10 Years ago, a student was murdered at Ashcombe College. Nobody ever found the murderer, and eventually police gave up, until a letter arrives adressed to you, signed by the victim. peice together evidence, interveiw people and solve the murder with your freinds.
+
+## Features
+- Interrogtion of Characters
+- Beautiful Character and Background Art
+- Captivating Dialog
+- Exiting Gameplay
+
+## How to play
+Play at the itch.io page here: 
+Click to advance to the next line of dialog
+
+## What I learned
+I tried to challenge myself this week, and experimented more with some of the hidden renpy features. 
+
+## Why I made this
+I made this project for week 9 of terra. If this project is shipped, that means I am 75% of the way there to an Ipad. 
+
+## How I made this
+I made this project using renpy, in visual studio code
+
+## Assets
+All of my assets are from itch.io. Please go support the amazing people making free itch.io assets here:
+
+## Ai Decleration
+I didn't use AI at all for this project.
+
+## Gallery
+Images coming soon..
