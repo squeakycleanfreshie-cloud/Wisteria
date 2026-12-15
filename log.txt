@@ -1,32 +1,31 @@
-2026-12-15 01:19:45 UTC
+2026-12-15 02:55:53 UTC
 macOS-26.7.4-arm64-arm-64bit
 Ren'Py 8.5.4.26072601+nightly
 
-Early init took 41 ms
-Loading error handling took 24 ms
-Loading script took 98 ms
+Early init took 43 ms
+Loading error handling took 38 ms
+Loading script took 668 ms
 Loading save slot metadata took 20 ms
 Loading persistent took 0 ms
-Running init code took 37 ms
+Running init code took 63 ms
 Loading analysis data took 3 ms
 Analyze and compile ATL took 1 ms
 Reloading save slot metadata took 2 ms
-Backing up script files to '/Users/remymoreau/Library/RenPy/backups/Wisteria':
 Dump and make backups took 37 ms
 Cleaning cache took 0 ms
 Making clean stores took 0 ms
-Initial gc took 26 ms
+Initial gc took 25 ms
 DPI scale factor: 1.000000
-Creating interface object took 1 ms
+Creating interface object took 0 ms
 Init translation took 0 ms
 Cleaning stores took 0 ms
-Load screen analysis took 0 ms
-Analyze screens took 8 ms
-Save screen analysis took 11 ms
+Load screen analysis took 14 ms
+Analyze screens took 1 ms
+Save screen analysis took 0 ms
 Save pyanalysis took 0 ms
-Save bytecode took 27 ms
+Save bytecode took 26 ms
 Running _start took 1 ms
-Interface start took 2429 ms
+Interface start took 1103 ms
 
 Initializing gl2 renderer:
 primary display bounds: (0, 0, 1470, 956)
@@ -36,172 +35,16 @@ Vendor: 'Apple'
 Renderer: 'Apple M2'
 Version: '2.1 Metal - 90.5'
 Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 4278190080), 'shifts': (16, 8, 0, 24), 'losses': (0, 0, 0, 0), 'current_w': 1470, 'current_h': 956, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
-Screen sizes: virtual=(1920, 1080) physical=(1368, 770) drawable=(2736, 1540)
+Screen sizes: virtual=(1920, 1080) physical=(1470, 790) drawable=(2940, 1580)
 Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1470, 790) drawable=(2940, 1580)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1470, 790) drawable=(2940, 1846)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1470, 923) drawable=(2940, 1846)
+Maximum texture size: 4096x4096
+Resize event: <Event(65533-VIDEORESIZE h=923, mod=0, size=(1470, 923), w=1470)>
 Cleaning stores took 0 ms
-Load screen analysis took 21 ms
+Load screen analysis took 19 ms
 Analyze screens took 0 ms
 Running _start took 1 ms
-Resetting cache.
-Early init took 4 ms
-Loading error handling took 24 ms
-Loading script took 78 ms
-Loading save slot metadata took 10 ms
-Loading persistent took 0 ms
-Running init code took 25 ms
-Loading analysis data took 8 ms
-Analyze and compile ATL took 1 ms
-Reloading save slot metadata took 2 ms
-Backing up script files to '/Users/remymoreau/Library/RenPy/backups/Wisteria':
-Dump and make backups took 37 ms
-Cleaning cache took 0 ms
-Making clean stores took 0 ms
-Initial gc took 33 ms
-DPI scale factor: 1.000000
-Creating interface object took 0 ms
-Init translation took 0 ms
-Cleaning stores took 0 ms
-Load screen analysis took 0 ms
-Analyze screens took 7 ms
-Save screen analysis took 10 ms
-Save pyanalysis took 0 ms
-Save bytecode took 0 ms
-Running _start took 1 ms
-Interface start took 185 ms
-
-Initializing gl2 renderer:
-primary display bounds: (0, 0, 1470, 956)
-swap interval: 1 frames
-Windowed mode.
-Vendor: 'Apple'
-Renderer: 'Apple M2'
-Version: '2.1 Metal - 90.5'
-Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 4278190080), 'shifts': (16, 8, 0, 24), 'losses': (0, 0, 0, 0), 'current_w': 1470, 'current_h': 956, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
-Screen sizes: virtual=(1920, 1080) physical=(1368, 770) drawable=(2736, 1540)
-Maximum texture size: 4096x4096
-Screen sizes: virtual=(1920, 1080) physical=(1368, 770) drawable=(2940, 1846)
-Maximum texture size: 4096x4096
-Screen sizes: virtual=(1920, 1080) physical=(1470, 923) drawable=(2940, 1846)
-Maximum texture size: 4096x4096
-Resize event: <Event(65533-VIDEORESIZE h=923, mod=0, size=(1470, 923), w=1470)>
-Screen sizes: virtual=(1920, 1080) physical=(729, 923) drawable=(1458, 1846)
-Maximum texture size: 4096x4096
-Resize event: <Event(65533-VIDEORESIZE h=923, mod=0, size=(729, 923), w=729)>
-Screen sizes: virtual=(1920, 1080) physical=(1470, 923) drawable=(2940, 1846)
-Maximum texture size: 4096x4096
-Resize event: <Event(65533-VIDEORESIZE h=923, mod=0, size=(1470, 923), w=1470)>
-Resetting cache.
-Early init took 8 ms
-Loading error handling took 14 ms
-Loading script took 94 ms
-Loading save slot metadata took 10 ms
-Loading persistent took 0 ms
-Running init code took 24 ms
-Loading analysis data took 3 ms
-Analyze and compile ATL took 1 ms
-Reloading save slot metadata took 1 ms
-Backing up script files to '/Users/remymoreau/Library/RenPy/backups/Wisteria':
-Dump and make backups took 37 ms
-Cleaning cache took 0 ms
-Making clean stores took 0 ms
-Initial gc took 33 ms
-DPI scale factor: 1.000000
-Creating interface object took 0 ms
-Init translation took 0 ms
-Cleaning stores took 0 ms
-Load screen analysis took 0 ms
-Analyze screens took 7 ms
-Save screen analysis took 10 ms
-Save pyanalysis took 0 ms
-Save bytecode took 1 ms
-Running _start took 1 ms
-Interface start took 192 ms
-
-Initializing gl2 renderer:
-primary display bounds: (0, 0, 1470, 956)
-swap interval: 1 frames
-Windowed mode.
-Vendor: 'Apple'
-Renderer: 'Apple M2'
-Version: '2.1 Metal - 90.5'
-Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 4278190080), 'shifts': (16, 8, 0, 24), 'losses': (0, 0, 0, 0), 'current_w': 1470, 'current_h': 956, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
-Screen sizes: virtual=(1920, 1080) physical=(1470, 790) drawable=(2940, 1580)
-Maximum texture size: 4096x4096
-Screen sizes: virtual=(1920, 1080) physical=(1470, 790) drawable=(2940, 1580)
-Maximum texture size: 4096x4096
-Resetting cache.
-Early init took 5 ms
-Loading error handling took 9 ms
-Loading script took 49 ms
-Loading save slot metadata took 9 ms
-Loading persistent took 0 ms
-Running init code took 22 ms
-Loading analysis data took 3 ms
-Analyze and compile ATL took 1 ms
-Reloading save slot metadata took 1 ms
-Dump and make backups took 36 ms
-Cleaning cache took 0 ms
-Making clean stores took 0 ms
-Initial gc took 34 ms
-DPI scale factor: 1.000000
-Creating interface object took 0 ms
-Init translation took 0 ms
-Cleaning stores took 0 ms
-Load screen analysis took 14 ms
-Analyze screens took 1 ms
-Save screen analysis took 0 ms
-Save pyanalysis took 0 ms
-Save bytecode took 0 ms
-Running _start took 1 ms
-Interface start took 158 ms
-
-Initializing gl2 renderer:
-primary display bounds: (0, 0, 1470, 956)
-swap interval: 1 frames
-Windowed mode.
-Vendor: 'Apple'
-Renderer: 'Apple M2'
-Version: '2.1 Metal - 90.5'
-Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 4278190080), 'shifts': (16, 8, 0, 24), 'losses': (0, 0, 0, 0), 'current_w': 1470, 'current_h': 956, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
-Screen sizes: virtual=(1920, 1080) physical=(1470, 790) drawable=(2940, 1580)
-Maximum texture size: 4096x4096
-Screen sizes: virtual=(1920, 1080) physical=(1470, 790) drawable=(2940, 1580)
-Maximum texture size: 4096x4096
-Resetting cache.
-Early init took 4 ms
-Loading error handling took 10 ms
-Loading script took 51 ms
-Loading save slot metadata took 9 ms
-Loading persistent took 0 ms
-Running init code took 23 ms
-Loading analysis data took 3 ms
-Analyze and compile ATL took 1 ms
-Reloading save slot metadata took 1 ms
-Dump and make backups took 36 ms
-Cleaning cache took 0 ms
-Making clean stores took 0 ms
-Initial gc took 35 ms
-DPI scale factor: 1.000000
-Creating interface object took 0 ms
-Init translation took 0 ms
-Cleaning stores took 0 ms
-Load screen analysis took 14 ms
-Analyze screens took 1 ms
-Save screen analysis took 0 ms
-Save pyanalysis took 0 ms
-Save bytecode took 0 ms
-Running _start took 1 ms
-Interface start took 166 ms
-
-Initializing gl2 renderer:
-primary display bounds: (0, 0, 1470, 956)
-swap interval: 1 frames
-Windowed mode.
-Vendor: 'Apple'
-Renderer: 'Apple M2'
-Version: '2.1 Metal - 90.5'
-Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 4278190080), 'shifts': (16, 8, 0, 24), 'losses': (0, 0, 0, 0), 'current_w': 1470, 'current_h': 956, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
-Screen sizes: virtual=(1920, 1080) physical=(1470, 790) drawable=(2940, 1580)
-Maximum texture size: 4096x4096
-Screen sizes: virtual=(1920, 1080) physical=(1470, 790) drawable=(2940, 1580)
-Maximum texture size: 4096x4096
