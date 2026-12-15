@@ -9,7 +9,7 @@
 
 ## How to play
 Play at the itch.io page here: 
-Click to advance to the next line of dialog
+Click to advance to the next line of dialog. The web build works, but isn't ideal and a bit buggy. But have fun while playing
 
 ## What I learned
 I tried to challenge myself this week, and experimented more with some of the hidden renpy features. 
@@ -18,7 +18,7 @@ I tried to challenge myself this week, and experimented more with some of the hi
 I made this project for week 9 of terra. If this project is shipped, that means I am 75% of the way there to an Ipad. 
 
 ## How I made this
-I made this project using renpy, in visual studio code
+I made this project using renpy, in visual studio code.
 
 ## Assets
 All of my assets are from itch.io. Please go support the amazing people making free itch.io assets here:
