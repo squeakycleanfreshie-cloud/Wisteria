@@ -32,3 +32,7 @@ I didn't use AI at all for this project. But I did reuse/copy-paste some AI code
 
 ## Gallery
 Images coming soon..
+
+## Notes
+Even though this is like the 10th VN I have made, the GUI is probably the most clunky and scrappy yet.
+Made with love, by Remy
