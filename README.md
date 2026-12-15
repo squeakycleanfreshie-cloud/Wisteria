@@ -13,10 +13,10 @@ Play at the itch.io page here:
 Click to advance to the next line of dialog. The web build works, but isn't ideal and a bit buggy. But have fun while playing
 
 ## What I learned
-I tried to challenge myself this week, and experimented more with some of the hidden renpy features. 
+I tried to challenge myself this week, and experimented more with some of the hidden renpy features that I have not really dipped my feet into. This includes sound effect, music and audio. 
 
 ## Why I made this
-I made this project for week 9 of terra. If this project is shipped, that means I am 75% of the way there to an Ipad. 
+I made this project for week 9 of terra. If this project is shipped, that means I am 75% of the way there to an Ipad. Yay! I can't belive it. I also made this project to continue my learning adventure in programming. Also isn't it funny that I have only made visual novels for terra lol!
 
 ## How I made this
 I made this project using renpy, in visual studio code.
@@ -28,7 +28,7 @@ https://sutemo.itch.io/male-character-sprite-for-visual-novel - Characters \
 https://hangryhotline.itch.io/spring-calls - Gui Pack 
 
 ## Ai Decleration
-I didn't use AI at all for this project.
+I didn't use AI at all for this project. But I did reuse/copy-paste some AI code from a previous project: the character transforms that auto make them bigger when they say something, around 10 lines of code.
 
 ## Gallery
 Images coming soon..
