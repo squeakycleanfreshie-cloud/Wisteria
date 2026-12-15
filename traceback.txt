@@ -1,0 +1,33 @@
+﻿I'm sorry, but an uncaught exception occurred.
+
+While running game code:
+  File "game/script.rpy", line 1, in script
+    define j = Character("Jordan", callback=talk_cb("boy1"))
+  File "game/script.rpy", line 1, in <module>
+    define j = Character("Jordan", callback=talk_cb("boy1"))
+                                            ^^^^^^^         
+NameError: name 'talk_cb' is not defined
+
+-- Full Traceback ------------------------------------------------------------
+
+Traceback (most recent call last):
+  File "game/script.rpy", line 1, in script
+    define j = Character("Jordan", callback=talk_cb("boy1"))
+  File "renpy/ast.py", line 2473, in execute
+    self.set()
+    ~~~~~~~~^^
+  File "renpy/ast.py", line 2485, in set
+    value = renpy.python.py_eval_bytecode(self.code.bytecode)
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "renpy/python.py", line 1301, in py_eval_bytecode
+    return eval(bytecode, globals, locals)
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "game/script.rpy", line 1, in <module>
+    define j = Character("Jordan", callback=talk_cb("boy1"))
+                                            ^^^^^^^         
+NameError: name 'talk_cb' is not defined
+
+macOS-26.7.4-arm64-arm-64bit arm64
+Ren'Py 8.5.4.26072601+nightly
+Wisteria 1.0
+Tue Dec 15 15:22:53 2026

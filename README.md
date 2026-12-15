@@ -3,7 +3,8 @@
 
 ## Features
 - Interrogtion of Characters
-- Beautiful Character and Background Art
+- Character Art
+- 3D Background Art
 - Captivating Dialog
 - Exiting Gameplay
 
@@ -22,6 +23,9 @@ I made this project using renpy, in visual studio code.
 
 ## Assets
 All of my assets are from itch.io. Please go support the amazing people making free itch.io assets here:
+https://potat0master.itch.io/free-visual-novel-backgrounds-school-mini-pack-2 - Backgrounds \
+https://sutemo.itch.io/male-character-sprite-for-visual-novel - Characters \
+https://hangryhotline.itch.io/spring-calls - Gui Pack 
 
 ## Ai Decleration
 I didn't use AI at all for this project.
