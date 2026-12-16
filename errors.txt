@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/script.rpy", line 171: choice menuitem expects a non-empty block.
+    "The pool":
+               ^
+
+Ren'Py Version: Ren'Py 8.5.4.26072601+nightly
+Wed Dec 16 18:02:14 2026

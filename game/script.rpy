@@ -157,18 +157,45 @@ label start:
     j "yeah."
     "Where do you go investigating and taking photos?"
     menu:
+default looked = set()
+label investigate:
+    $ looked = set()
+label investigate_menu:
+    menu:
+        set looked
         "The fence":
             "You look at the fence."
-            "Its a chain-wire fence, about 5meters long."
-            "It is all rusted, and old"
-            "across from them, there are the student residences."
-            "about 50m away."
-            "you take a few photos, and jot down your observations on your phone."
+            "It's a chain-wire fence, about 5 meters long."
+            "It is all rusted, and old."
+            "Across from them, there are the student residences."
+            "About 50m away."
+            "You take a few photos, and jot down your observations on your phone."
+            jump investigate_menu
         "The benches":
             "You look at the benches."
-            "One of them is broken"
-            "They are old. Probably the same benches from 1993"
+            "One of them is broken."
+            "They are old. Probably the same benches from 1993."
+            jump investigate_menu
         "The pool":
-
+            "The pool is clean."
+            "It got renovated a few years ago, back when you started school."
+            "The tiling is green. An odd choice for a pool."
+            jump investigate_menu
+        "That's enough for now" if len(looked) >= 3:
+            "You've seen enough."
+            o "I have to go now, see you at home"
+            j "Great. See you."
+            "You walk over to the student residences, into your room."
+            # change scene to room
+            "You share your room with Otis. The only bad thing about having otis as a roommate is that he gets angry at you whenever you leave things messy"
+            "So you try to make sure to clean up, for him so he doesn't get angry when you get home."
+            "You then go to the library, and print out all of the photos."
+            "You stick them up onto the pinboard."
+            "Something catches your eye."
+            "From the southern student residences, you could see the pool clearly."
+            menu:
+                "Go over there to test your theory":
+                "Wait for otis":
+    # story continues here
 
     return
