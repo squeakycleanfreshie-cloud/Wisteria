@@ -151,5 +151,24 @@ label start:
     "You walk down to the off campus fitness center."
     "The fitness center is 10 minute walk."
     scene smp2_sp1_day3
+    # implement map animation here when you have the time bro
+    "You arrive, and the swim team swim in the swimming pool."
+    o "This place feels weird, after we know the truth."
+    j "yeah."
+    "Where do you go investigating and taking photos?"
+    menu:
+        "The fence":
+            "You look at the fence."
+            "Its a chain-wire fence, about 5meters long."
+            "It is all rusted, and old"
+            "across from them, there are the student residences."
+            "about 50m away."
+            "you take a few photos, and jot down your observations on your phone."
+        "The benches":
+            "You look at the benches."
+            "One of them is broken"
+            "They are old. Probably the same benches from 1993"
+        "The pool":
+
 
     return
