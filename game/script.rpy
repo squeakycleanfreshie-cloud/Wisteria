@@ -1,9 +1,9 @@
 # transforms
 transform quiet:
-    ease 0.15 zoom 0.8
+    ease 0.15 zoom 0.7
 
 transform talking:
-    ease 0.15 zoom 0.88
+    ease 0.15 zoom 0.77
 
 # talker bigger animation
 init -1 python:
@@ -25,6 +25,7 @@ init -1 python:
 define j = Character("Jordan", callback=talk_cb("boy1"))
 define o = Character("Otis", callback=talk_cb("boy2"))
 define m = Character("DS Margaret Brooks")
+define b = Character("Mr Brooks")
 
 # image biggers
 image smp_hallway22_day2 = Transform("smp_hallway22_day2.png", size=(1920, 1080))
@@ -72,9 +73,40 @@ label start:
     j "Well if you need any help, I'm here."
     o "Thanks."
     j "Do you know what we have next?"
-    o "Science I think."
+    o "History I think."
     j "Okay."
     "You and Otis walk to class"
     scene smp_classroom1_day1
+    show boy1 at left, quiet
+    show boy2 at right, quiet
+    b "Okay Class, Today we are going to be investigating a local historical event."
+    b "You are requried to create a 10 slide slideshow to present to class about your chosen topic."
+    b "The slideshow must be really in detail, with at least one video, and one interveiw with someone involved."
+    b "This assignment is going to be 25% of your total yearly grade."
+    b "Work in groups of no more, no less than 2."
+    "You look over at Otis, and he looks back."
+    b "Please get out your laptops and begin"
+    b "More information is on canvas."
+    "You and otis get out your laptops, and you create a presentation."
+    j "What do you want to do?"
+    o "I don't know?"
+    "You and Otis look through a news site for historical events."
+    o "I found something!"
+    j "What?"
+    o "Someone at {i}our{/i} school was murdered."
+    j "No way."
+    j "When?"
+    o "1993. And you won't beleive this."
+    o "They never found the murderer."
+    j "What? How do we not know about this?"
+    o "I'm guessing the school did a pretty good job at hiding it."
+    o "They probably don't want people to know that a murder happened in school"
+    j "That would be great for buisness..."
+    o "Yeah."
+    o "So wanna do that?"
+    j "Sure! We could try to investigate.."
+    o "And solve the murder?"
+    j "We probarbly won't get anywhere, but it will be fun."
+    o "Great."
 
     return
