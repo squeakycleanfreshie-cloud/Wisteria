@@ -1,33 +1,27 @@
 ﻿I'm sorry, but an uncaught exception occurred.
 
 While running game code:
-  File "game/script.rpy", line 1, in script
-    define j = Character("Jordan", callback=talk_cb("boy1"))
-  File "game/script.rpy", line 1, in <module>
-    define j = Character("Jordan", callback=talk_cb("boy1"))
-                                            ^^^^^^^         
-NameError: name 'talk_cb' is not defined
+  File "game/script.rpy", line 85, in script
+    b "This assignment is going to be 25% of your total yearly grade."
+TypeError: %o format: an integer is required, not TagQuotingDict
 
 -- Full Traceback ------------------------------------------------------------
 
 Traceback (most recent call last):
-  File "game/script.rpy", line 1, in script
-    define j = Character("Jordan", callback=talk_cb("boy1"))
-  File "renpy/ast.py", line 2473, in execute
-    self.set()
-    ~~~~~~~~^^
-  File "renpy/ast.py", line 2485, in set
-    value = renpy.python.py_eval_bytecode(self.code.bytecode)
-            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
-  File "renpy/python.py", line 1301, in py_eval_bytecode
-    return eval(bytecode, globals, locals)
-           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "game/script.rpy", line 1, in <module>
-    define j = Character("Jordan", callback=talk_cb("boy1"))
-                                            ^^^^^^^         
-NameError: name 'talk_cb' is not defined
+  File "game/script.rpy", line 85, in script
+    b "This assignment is going to be 25% of your total yearly grade."
+  File "renpy/ast.py", line 2935, in execute
+    Say.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "renpy/ast.py", line 994, in execute
+    renpy.exports.say(who, what, *args, **kwargs)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/exports/sayexports.py", line 118, in say
+    what = what % tag_quoting_dict
+           ~~~~~^~~~~~~~~~~~~~~~~~
+TypeError: %o format: an integer is required, not TagQuotingDict
 
-macOS-26.7.4-arm64-arm-64bit arm64
+macOS-27.4-arm64-arm-64bit arm64
 Ren'Py 8.5.4.26072601+nightly
 Wisteria 1.0
-Tue Dec 15 15:22:53 2026
+Wed Dec 16 16:12:25 2026

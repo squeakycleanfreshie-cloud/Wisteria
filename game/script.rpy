@@ -21,22 +21,34 @@ init -1 python:
                     renpy.show((tag,) + tuple(attrs), at_list=[positions[pos], size])
         return cb
 
+# text blip sound
+init python:
+    def blip_callback(event, interact=True, **kwargs):
+        if not interact:
+            return
+        if event == "show":
+            renpy.sound.play("audio/blip.mp3", loop=True, channel="sound")
+        elif event in ("slow_done", "end"):
+            renpy.sound.stop(channel="sound")
+
 # characters
-define j = Character("Jordan", callback=talk_cb("boy1"))
-define o = Character("Otis", callback=talk_cb("boy2"))
+# characters
+define j = Character("Jordan", callback=[talk_cb("boy1"), blip_callback])
+define o = Character("Otis", callback=[talk_cb("boy2"), blip_callback])
 define m = Character("DS Margaret Brooks")
-define b = Character("Mr Brooks")
+define b = Character("Mr Brooks", callback=blip_callback)
 
 # image biggers
 image smp_hallway22_day2 = Transform("smp_hallway22_day2.png", size=(1920, 1080))
 image smp2_sp1_day3 = Transform("smp2_sp1_day3.png", size=(1920, 1080))
 image bg black = Transform("black.png", size=(1920, 1080))
 
+
 # the game starts here
 label start:
     scene smp2_sp1_day3
     $ preferences.text_cps = 40
-    play music "start.mp3" volume 0.3
+    play music "audio/start.mp3" volume 1
     m "Tobias Finch was murdered on the 7th of October, 1993 at Ashcombe College."
     m "He was drowned in the school swimming pool. His body was found by a group of runners at 6:00 AM."
     m "His death was likely at 2:00 AM, and he was last seen around 11:00 PM at a party."
@@ -51,7 +63,7 @@ label start:
     $ preferences.text_cps = 10
     "10 years later..."
     $ preferences.text_cps = 50
-    play music "background_music.mp3" volume 0.3
+    play music "audio/background_music.mp3" volume 0.02
     scene smp_hallway22_day2
     show boy1 at left, quiet
     show boy2 at right, quiet
@@ -76,13 +88,13 @@ label start:
     o "History I think."
     j "Okay."
     "You and Otis walk to class"
-    scene smp_classroom1_day1
+    scene smp_classroom1_day1 with fade
     show boy1 at left, quiet
     show boy2 at right, quiet
     b "Okay Class, Today we are going to be investigating a local historical event."
     b "You are requried to create a 10 slide slideshow to present to class about your chosen topic."
     b "The slideshow must be really in detail, with at least one video, and one interveiw with someone involved."
-    b "This assignment is going to be 25% of your total yearly grade."
+    b "This assignment is going to be 25 percent of your total yearly grade."
     b "Work in groups of no more, no less than 2."
     "You look over at Otis, and he looks back."
     b "Please get out your laptops and begin"
@@ -108,5 +120,36 @@ label start:
     o "And solve the murder?"
     j "We probarbly won't get anywhere, but it will be fun."
     o "Great."
+    "You and Otis keep working through your project, and it goes well."
+    "Your teacher walks towards you, to check on how you are going"
+    b "What event have you chosen boys?"
+    o "We are doing the 1993 Ascombe College Murder"
+    "Mr Brooks goes silent."
+    b "How did you find out"
+    "He says this with his voice down."
+    o "It just came up on Google."
+    b "I thought the school wiped everything."
+    b "Boys, I'm okay with you doing this, but I'm not sure the school is."
+    j "Please.."
+    b "You can do it, as long as you don't present to the class."
+    b "If the school finds out I'm letting you do this, I'm in trouble"
+    j "Why?"
+    b "This is a murder, Jordan. Only in the past 5 years, the records of it happening were wiped."
+    b "Hundreds of students unenrolled after it. It effected buisness drastically."
+    "The bell rings."
+    b "Good luck boys. Can you also be quite about telling people that your doing this."
+    o "Sure."
+    j "Okay good."
+    "Mr Brooks dismisses the class, and your other classes go as usual."
+    "You meet Otis at the end of the day."
+    j "Hey."
+    o "Hi."
+    j "Mr Brooks reaction to us finding about the murder was pretty weird, no?"
+    o "Yeah, I think the school is just really worried about their reputation"
+    j "Do you want to go to the pool and just take some photos for the project?"
+    o "sounds good, I have got french lessons in an hour but I can still go."
+    "You walk down to the off campus fitness center."
+    "The fitness center is 10 minute walk."
+    scene smp2_sp1_day3
 
     return
