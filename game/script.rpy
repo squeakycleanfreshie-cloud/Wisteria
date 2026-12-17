@@ -32,17 +32,16 @@ init python:
             renpy.sound.stop(channel="sound")
 
 # characters
-# characters
 define j = Character("Jordan", callback=[talk_cb("boy1"), blip_callback])
 define o = Character("Otis", callback=[talk_cb("boy2"), blip_callback])
 define m = Character("DS Margaret Brooks")
 define b = Character("Mr Brooks", callback=blip_callback)
+define bl = Character("Blake", callback=blip_callback)
 
 # image biggers
 image smp_hallway22_day2 = Transform("smp_hallway22_day2.png", size=(1920, 1080))
 image smp2_sp1_day3 = Transform("smp2_sp1_day3.png", size=(1920, 1080))
 image bg black = Transform("black.png", size=(1920, 1080))
-
 
 # the game starts here
 label start:
@@ -185,6 +184,7 @@ label investigate_menu:
             "You've seen enough."
             o "I have to go now, see you at home"
             j "Great. See you."
+            hide boy2
             "You walk over to the student residences, into your room."
             # change scene to room
             "You share your room with Otis. The only bad thing about having otis as a roommate is that he gets angry at you whenever you leave things messy"
@@ -195,6 +195,50 @@ label investigate_menu:
             "From the southern student residences, you could see the pool clearly."
             menu:
                 "Go over there to test your theory":
+                    "You walk over to the South Block and look around."
+                    "The veiw of the pool is clear, and you can hear boys shouting on the swimming team"
+                    "Maybe someone was home on the morning of the murder"
+                    "Your going to have to go into the school records to find more about it."
+                    "You feel a hand touch your shoulder"
+                    show boy3 at right
+                    bl "Jordan!"
+                    j "Hey Blake."
+                    j "How you been?"
+                    bl "Good! I've missed you since you left our class. How is your new class?"
+                    j "Good, Good. But its not the same."
+                    j "At least I got Otis though."
+                    bl "Thats good."
+                    bl "Mrs Anderson is still always in a bad mood, as usual."
+                    j "ha, rember that time where she sent you outside for no reason in that test."
+                    bl "she said she would give me a zero, but she never did."
+                    j "hah, I miss the fun time we had in that class."
+                    bl "Yeah, Its not the same without you"
+                    bl "You brought this energy into the class."
+                    bl "I know how weird it sounds."
+                    bl "But anyway, what are you doing in South block?"
+                    bl "Don't you live in like West Block?"
+                    menu:
+                        "Tell him the truth":
+                            j "Yeah, are you doing the history assignment where you have to 'investigate' a local event?"
+                            bl "Yeah."
+                            j "Well, did you know-"
+                            "You make sure to lower your voice so nobody hears."
+                            j "There was a murder. In our school"
+                            bl "What?!"
+                            j "Yeah, 10 years ago."
+                            j "And the school has completly covered it up, wiped the whole record off of it."
+                            bl "Why can't everyone know?"
+                            j "Mr Brooks will loose his job. But he was nice, so he let us do it, as long as we didn't present."
+                            j "And I'm interested in it anyway"
+                            bl "Wow. I would talk to you more, but I have to go to swim training."
+                            "You decide not to tell him about where the murder was."
+                            j "Bye!"
+                        "Tell him your going on a walk":
+                            j "Just going on a walk to clear my head."
+                            bl "Thats cool"
+                            bl "I would talk to you more, but I have to go to swim training."
+                            j "Bye!"
+                        "Tell him you're visiting a friend":
                 "Wait for otis":
     # story continues here
 
