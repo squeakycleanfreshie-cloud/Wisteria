@@ -233,13 +233,41 @@ label investigate_menu:
                             bl "Wow. I would talk to you more, but I have to go to swim training."
                             "You decide not to tell him about where the murder was."
                             j "Bye!"
+                            "You walk back home and make yourself some microwave dinner."
+                            "You don't really feel like going to the dining hall tonight."
+                            "Otis comes back home"
+                            jump otis_comes_back
                         "Tell him your going on a walk":
                             j "Just going on a walk to clear my head."
                             bl "Thats cool"
                             bl "I would talk to you more, but I have to go to swim training."
                             j "Bye!"
+                            bl "Bye."
+                            "You walk back home and make yourself some microwave dinner."
+                            "You don't really feel like going to the dining hall tonight."
+                            "Otis comes back home"
+                            jump otis_comes_back
                         "Tell him you're visiting a friend":
+                            j "Oh, Just visiting someone."
+                            bl "Who?"
+                            j "You don't know them."
+                            bl "But who?"
+                            j "You wouldn't know them."
+                            bl "I don't know what your up to, but I smell something fishy."
+                            bl "I gotta go though. See ya."
+                            j "Bye."
+                            "That was close."
+                            "You walk back home and make yourself some microwave dinner."
+                            "You don't really feel like going to the dining hall tonight."
+                            "Otis comes back home"
+                            jump otis_comes_back
+
+                        
                 "Wait for otis":
+                
+
+label otis_comes_back:
+
     # story continues here
 
     return
