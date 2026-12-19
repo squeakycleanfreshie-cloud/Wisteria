@@ -43,6 +43,7 @@ define r = Character("Ryan", callback=blip_callback)
 image smp_hallway22_day2 = Transform("smp_hallway22_day2.png", size=(1920, 1080))
 image smp2_sp1_day3 = Transform("smp2_sp1_day3.png", size=(1920, 1080))
 image bg black = Transform("black.png", size=(1920, 1080))
+image bedroom = Transform("bedroom.png", size=(1920, 1080))
 
 default looked = set()
 
@@ -189,7 +190,8 @@ label investigate_menu:
             j "Great. See you."
             hide boy2
             "You walk over to the student residences, into your room."
-            # change scene to room
+            scene bedroom
+            show boy1 at left, quiet
             "You share your room with Otis. The only bad thing about having otis as a roommate is that he gets angry at you whenever you leave things messy"
             "So you try to make sure to clean up, for him so he doesn't get angry when you get home."
             "You then go to the library, and print out all of the photos."
@@ -369,6 +371,7 @@ label investigate_menu:
                     o "You could.."
                     menu:
                         "Do the community service.":
+                            $ club = "service"
                             j "Agh. I guess I will do the community service."
                             o "Yes!"
                             j "Hey, but you gotta do the community service too! Your not getting off the hook."
@@ -378,6 +381,7 @@ label investigate_menu:
                             "You arrive at the dinner hall. Dinner is mac and cheese."
                             jump dinner_hall_1
                         "Fundraise":
+                            $ club = "money"
                             j "I'm gonna fundraise."
                             o "What?"
                             o "How are you gonna get that money!?"
@@ -387,6 +391,7 @@ label investigate_menu:
                             "You arrive at the dinner hall. Dinner is mac and cheese."
                             jump dinner_hall_1
                         "Do the speech":
+                            $ club = "speech"
                             j "Speech. I guess I'm writing a speech"
                             o "Nobody gets in on speech. It is just a popularity contest!"
                             j "I can do it."
@@ -397,6 +402,7 @@ label investigate_menu:
                             "You arrive at the dinner hall. Dinner is mac and cheese."
                             jump dinner_hall_1
                         "Do none":
+                            $ club = "none"
                             j "none. I don't want to join this socciety."
                             j "We can solve this without being apart of it."
                             o "Please."
@@ -410,6 +416,8 @@ label dinner_hall_1:
     jump day_2
 
 label otis_comes_back:
+    scene bedroom
+    show boy1 at left, quiet
     show boy2 at right, quiet
     j "Otis!"
     o "hey."
@@ -421,7 +429,30 @@ label otis_comes_back:
     j "I regret not choosing french."
     j "Your going to have so much fun!"
     o "Yeah I'm really exited."
+    o "I'm gonna go have dinner. I see you reheated one of your microwave meals."
+    j "yeah. Sorry I got hungry."
+    o "See ya."
+    j "Bye."
+    hide boy2
+    "You watch some more TV, and go to bed because of how tired you are, before Otis comes back."
     jump day_2
 
 label day_2:
+    scene bedroom
+    "Your eyes slowly open as the sun shines in them."
+    o "Good Morning Jordan!"
+    j "Good Morning..."
+    j "What time is it?"
+    o "8:45."
+    j "What day is it?"
+    o "Saturday."
+    j "Yes! No school."
+    j "I'm gonna go back to sleep."
+    o "Okay."
+    $ preferences.text_cps = 10
+    scene black
+    "...."
+    $ preferences.text_cps = 50
+    scene bedroom
+    "You wake up again, feeling more refreshed than before."
     return
