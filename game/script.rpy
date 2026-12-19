@@ -44,6 +44,8 @@ image smp_hallway22_day2 = Transform("smp_hallway22_day2.png", size=(1920, 1080)
 image smp2_sp1_day3 = Transform("smp2_sp1_day3.png", size=(1920, 1080))
 image bg black = Transform("black.png", size=(1920, 1080))
 
+default looked = set()
+
 # the game starts here
 label start:
     scene smp2_sp1_day3
@@ -156,8 +158,6 @@ label start:
     o "This place feels weird, after we know the truth."
     j "yeah."
     "Where do you go investigating and taking photos?"
-    menu:
-default looked = set()
 label investigate:
     $ looked = set()
 label investigate_menu:
@@ -373,6 +373,7 @@ label investigate_menu:
                             j "I'll tutour you. We can do this."
                             o "Okay. Thats fair."
                             "You arrive at the dinner hall. Dinner is mac and cheese."
+                            jump dinner_hall_1
                         "Fundraise":
                             j "I'm gonna fundraise."
                             o "What?"
@@ -381,7 +382,8 @@ label investigate_menu:
                             o "Jordan.. Are you sure?"
                             j "Yes!"
                             "You arrive at the dinner hall. Dinner is mac and cheese."
-                        "Do the speech"
+                            jump dinner_hall_1
+                        "Do the speech":
                             j "Speech. I guess I'm writing a speech"
                             o "Nobody gets in on speech. It is just a popularity contest!"
                             j "I can do it."
@@ -390,13 +392,19 @@ label investigate_menu:
                             j "Your gonna do this if I do this."
                             o "Fine that fair, I guess"
                             "You arrive at the dinner hall. Dinner is mac and cheese."
+                            jump dinner_hall_1
                         "Do none":
                             j "none. I don't want to join this socciety."
                             j "We can solve this without being apart of it."
                             o "Please."
                             j "no."
                             "You arrive at the dinner hall. Dinner is mac and cheese. but something feels salty between you and otis."
-                    
+                            jump dinner_hall_1
+label dinner_hall_1:
+    jump day_2
 
 label otis_comes_back:
+    jump day_2
+
+label day_2:
     return
