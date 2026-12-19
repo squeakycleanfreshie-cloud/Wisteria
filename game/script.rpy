@@ -37,6 +37,7 @@ define o = Character("Otis", callback=[talk_cb("boy2"), blip_callback])
 define m = Character("DS Margaret Brooks")
 define b = Character("Mr Brooks", callback=blip_callback)
 define bl = Character("Blake", callback=blip_callback)
+define r = Character("Ryan", callback=blip_callback)
 
 # image biggers
 image smp_hallway22_day2 = Transform("smp_hallway22_day2.png", size=(1920, 1080))
@@ -260,12 +261,70 @@ label investigate_menu:
                             "You walk back home and make yourself some microwave dinner."
                             "You don't really feel like going to the dining hall tonight."
                             "Otis comes back home"
-                            jump otis_comes_back
-
-                        
+                            jump otis_comes_back 
                 "Wait for otis":
-                
-
+                    "You get some math homework done."
+                    "Answer the worksheet:"
+                    $ ans_1 = renpy.input("5x7")
+                    $ ans_2 = renpy.input("9x8")
+                    $ ans_3 = renpy.input("2x5")
+                    $ ans_4 = renpy.input("12x6")
+                    $ ans_5 = renpy.input("6x6")
+                    $ ans_6 = renpy.input("5x7+4")
+                    "You finish the worksheet, and watch some youtube until Otis comes home"
+                    o "Hey."
+                    j "How was French?"
+                    o "Good. We are getting ready to go on our Paris Trip."
+                    j "Thats soon? When is it?"
+                    o "One month."
+                    j "That came up so quickly!"
+                    j "I regret not choosing french."
+                    j "Your going to have so much fun!"
+                    o "Yeah I'm really exited."
+                    j "lets go get dinner."
+                    "You and Otis walk over to the dining hall."
+                    j "I noticed something when I setup the pinboard."
+                    o "I saw you set that up. Good job."
+                    j "Thanks, but I noticed from the pool you could see the south block."
+                    j "Maybe we could find someone living their at the time?"
+                    o "Good Idea! And we could use them for the interivw."
+                    o "How old would someone be now if they were in high school in 1993?"
+                    "You count on your fingers."
+                    j "10,20,30,40- around 45-50 years old I think?"
+                    o "Woah."
+                    o "Did your Dad go to Ashcombe?"
+                    j "No."
+                    o "My Dad did, and my mum went to Riverside, and thats how they met!"
+                    o "And my dad is 46 years old."
+                    j "What? Did he ever talk about it?"
+                    o "No. Never."
+                    j "How weird?"
+                    o "I'll call him."
+                    j "Make sure no teacher sees you."
+                    "He pulls out his phone, and calls his dad, putting the phone on speaker."
+                    o "Hey Dad!"
+                    r "Hi Otis, you haven't called us in a while."
+                    o "Sorry, School has just been really busy lately."
+                    r "It's alright. It is good to hear from you."
+                    o "I have a quick question before I go to dinner."
+                    r "Sure? What is it."
+                    o "Do you know about the Murder that happened in the swimming pool at our school?"
+                    r "Did they tell you?"
+                    r "Who told you?"
+                    o "I just found out."
+                    o "But were you their when the murder happend."
+                    "His voice seems to have dampened."
+                    r "Yeah."
+                    r "Tobias Finch was my best freind."
+                    r "After he died. I fell apart."
+                    r "Even thinking about it makes me sad."
+                    r "He was such a good person."
+                    r "I don't even know why someone would do that."
+                    o "Oh. Dad. I'm sorry to bring it up."
+                    r "It is fine."
+                    r "Do you have any other questions?"
+                    o "What block did you live in?"
+                    r "South Block. Thats where all the year 8's lived that year."
 label otis_comes_back:
 
     # story continues here
