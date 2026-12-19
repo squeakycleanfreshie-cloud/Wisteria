@@ -153,6 +153,8 @@ label start:
     "You walk down to the off campus fitness center."
     "The fitness center is 10 minute walk."
     scene smp2_sp1_day3
+    show boy1 at left, quiet
+    show boy2 at right, quiet
     # implement map animation here when you have the time bro
     "You arrive, and the swim team swim in the swimming pool."
     o "This place feels weird, after we know the truth."
@@ -270,8 +272,9 @@ label investigate_menu:
                     $ ans_3 = renpy.input("2x5")
                     $ ans_4 = renpy.input("12x6")
                     $ ans_5 = renpy.input("6x6")
-                    $ ans_6 = renpy.input("5x7+4")
+                    $ ans_6 = renpy.input("5+4")
                     "You finish the worksheet, and watch some youtube until Otis comes home"
+                    show boy2 at right, quiet
                     o "Hey."
                     j "How was French?"
                     o "Good. We are getting ready to go on our Paris Trip."
@@ -407,6 +410,7 @@ label dinner_hall_1:
     jump day_2
 
 label otis_comes_back:
+    show boy2 at right, quiet
     j "Otis!"
     o "hey."
     j "How was French?"
