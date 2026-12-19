@@ -401,9 +401,22 @@ label investigate_menu:
                             "You arrive at the dinner hall. Dinner is mac and cheese. but something feels salty between you and otis."
                             jump dinner_hall_1
 label dinner_hall_1:
+    "You walk to the line, scan your student card and get served mac and cheese, tomato soup, hot custard and some cordial."
+    "It tastes like it does every day. Not bad, but not great."
+    "You then walk home with Otis, watch some TV and go to bed."
     jump day_2
 
 label otis_comes_back:
+    j "Otis!"
+    o "hey."
+    j "How was French?"
+    o "Good. We are getting ready to go on our Paris Trip."
+    j "Thats soon? When is it?"
+    o "One month."
+    j "That came up so quickly!"
+    j "I regret not choosing french."
+    j "Your going to have so much fun!"
+    o "Yeah I'm really exited."
     jump day_2
 
 label day_2:
