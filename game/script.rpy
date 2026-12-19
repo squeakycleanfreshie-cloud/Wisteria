@@ -98,6 +98,7 @@ label start:
     b "You are requried to create a 10 slide slideshow to present to class about your chosen topic."
     b "The slideshow must be really in detail, with at least one video, and one interveiw with someone involved."
     b "This assignment is going to be 25 percent of your total yearly grade."
+    b "You have 2 terms, so I want this to be high quality."
     b "Work in groups of no more, no less than 2."
     "You look over at Otis, and he looks back."
     b "Please get out your laptops and begin"
@@ -200,6 +201,7 @@ label investigate_menu:
             "From the southern student residences, you could see the pool clearly."
             menu:
                 "Go over there to test your theory":
+                    $ left_otis = True
                     "You walk over to the South Block and look around."
                     "The veiw of the pool is clear, and you can hear boys shouting on the swimming team"
                     "Maybe someone was home on the morning of the murder"
@@ -267,6 +269,7 @@ label investigate_menu:
                             "Otis comes back home"
                             jump otis_comes_back 
                 "Wait for otis":
+                    $ left_otis = False
                     "You get some math homework done."
                     "Answer the worksheet:"
                     $ ans_1 = renpy.input("5x7")
@@ -455,4 +458,23 @@ label day_2:
     $ preferences.text_cps = 50
     scene bedroom
     "You wake up again, feeling more refreshed than before."
+    j "Good Morning, Again."
+    "You hop out of bed."
+    j "Are you up to do some of our history project today? I'm really enjoying it."
+    o "Yes! Same"
+    "You get some cereal from your cupboard."
+    "At ashcombe college, they are all about giving you 'independence'"
+    "But it is really just a plan to save money."
+    "You get 1 or 2 meals a day. Depending on how much you pay, of course."
+    "Some kids are on the 3 meals plan. The lazy ones."
+    "Your on the 1 meal a day plan. But you like cooking so it isn't a struggle."
+    if left_otis == True:
+        j "So, yesterday, when you were at french I did some more research."
+        j "And I found out, that from the s block, you can see the pool"
+        j "So maybe if we found out who was living their at the time, we might have someone to intervew?"
+    elif left_otis == False:
+    else:
+        "Umm, Remy you made a mistake."
+        "SO, i'm just gonna end the game"
+        "Hopefully your not seeing this tho"
     return
