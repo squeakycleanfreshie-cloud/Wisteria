@@ -46,6 +46,8 @@ image bg black = Transform("black.png", size=(1920, 1080))
 image bedroom = Transform("bedroom.png", size=(1920, 1080))
 
 default looked = set()
+default left_otis = False
+default club = "none"
 
 # the game starts here
 label start:
@@ -492,42 +494,68 @@ label day_2:
         j "hey, who said I couldn't do the speech or donating?"
         o "You could.."
         menu:
-        "Do the community service.":
-            $ club = "service"
-            j "Agh. I guess I will do the community service."
-            o "Yes!"
-            j "Hey, but you gotta do the community service too! Your not getting off the hook."
-            o "I can't get above 50 percent on any of my tests!"
-            j "I'll tutour you. We can do this."
-            o "Okay. Thats fair."
-        "Fundraise":
-            $ club = "money"
-            j "I'm gonna fundraise."
-            o "What?"
-            o "How are you gonna get that money!?"
-            j "I just email a few rich people, and hopefully they donate."
-            o "Jordan.. Are you sure?"
-            j "Yes!"
-        "Do the speech":
-            $ club = "speech"
-            j "Speech. I guess I'm writing a speech"
-            o "Nobody gets in on speech. It is just a popularity contest!"
-            j "I can do it."
-            j "And you will be too."
-            o "No. I hate public speaking"
-            j "Your gonna do this if I do this."
-            o "Fine that fair, I guess"
-        "Do none":
-            $ club = "none"
-            j "none. I don't want to join this socciety."
-            j "We can solve this without being apart of it."
-            o "Please."
-            j "no."
-label dinner_hall_1:
+            "Do the community service.":
+                $ club = "community service"
+                j "Agh. I guess I will do the community service."
+                o "Yes!"
+                j "Hey, but you gotta do the community service too! Your not getting off the hook."
+                o "I can't get above 50 percent on any of my tests!"
+                j "I'll tutour you. We can do this."
+                o "Okay. Thats fair."
+            "Fundraise":
+                $ club = "fundraising"
+                j "I'm gonna fundraise."
+                o "What?"
+                o "How are you gonna get that money!?"
+                j "I just email a few rich people, and hopefully they donate."
+                o "Jordan.. Are you sure?"
+                j "Yes!"
+                o "Well, I'm gonna do the community service"
+            "Do the speech":
+                $ club = "speech"
+                j "Speech. I guess I'm writing a speech"
+                o "Nobody gets in on speech. It is just a popularity contest!"
+                j "I can do it."
+                j "And you will be too."
+                o "No. I hate public speaking"
+                j "Your gonna do this if I do this."
+                o "Fine that fair, I guess"
+            "Do none":
+                $ club = "none"
+                j "none. I don't want to join this socciety."
+                j "We can solve this without being apart of it."
+                o "Please."
+                j "no."
+                jump no_club
+        o "Okay, now we have a plan, lets go talk to the solcitce socciety counsellor"
+        j "Whover named it is not very good at naming things."
+        j "It sounds like a cult"
+        o "yeah."
+        jump club
 
     elif left_otis == False:
+        if club == "none":
+            jump no_club
+        else:
+            jump club
     else:
         "Umm, Remy you made a mistake."
         "SO, i'm just gonna end the game"
         "Hopefully your not seeing this tho"
+        return
+
+label no_club:
+    "TODO: no club path"
+    return
+
+label club:
+    "You and otis walk over to the solcitce office."
+    "You have never been in here"
+    "You never really had the desire to be in to socciety."
+    "It was always too competetive."
+    "And members were always too showy, with the pins on their blazers, always called over to the office to do some sort of task"
+    "But you gotta do this. Mainly to make otis happy, but you gotta do this."
+    "So your going to enjoy this [club]"
+
+
     return
