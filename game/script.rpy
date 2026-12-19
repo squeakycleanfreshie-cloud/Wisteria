@@ -380,11 +380,22 @@ label investigate_menu:
                             j "I just email a few rich people, and hopefully they donate."
                             o "Jordan.. Are you sure?"
                             j "Yes!"
+                            "You arrive at the dinner hall. Dinner is mac and cheese."
                         "Do the speech"
                             j "Speech. I guess I'm writing a speech"
                             o "Nobody gets in on speech. It is just a popularity contest!"
                             j "I can do it."
+                            j "And you will be too."
+                            o "No. I hate public speaking"
+                            j "Your gonna do this if I do this."
+                            o "Fine that fair, I guess"
+                            "You arrive at the dinner hall. Dinner is mac and cheese."
                         "Do none":
+                            j "none. I don't want to join this socciety."
+                            j "We can solve this without being apart of it."
+                            o "Please."
+                            j "no."
+                            "You arrive at the dinner hall. Dinner is mac and cheese. but something feels salty between you and otis."
                     
 
 label otis_comes_back:
