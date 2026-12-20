@@ -569,81 +569,87 @@ label club:
         k "Just over 100,000 to beat 5th place."
         "It's a lot, but at least its not as much as you thought."
         j "Okay"
-        "Miss Kip takes you over to the personality test room. This is feeling a bit too much like scientology."
-        "Okay, Just fill out the form. In the meantime I will get otis done and get your account setup."
-        "She leaves the small room and closes the door."
-        "The walls are painted green and the floors are wooden."
-        "You begin to fill out the form"
-        "Your group has a big project. What do you do?"
-        menu:
-            "Take charge and assign jobs":
-                "Ideal weekend"
-            "Pitch an ambitious idea":
-                "Ideal weekend"
-            "Research the best approach":
-                "Ideal weekend"
-            "Do your part your own way":
-                "Ideal weekend"
-            "Check everyone's okay and has what they need":
-                "Ideal weekend"
-        menu:
-            "Organising a big hangout":
-                "A rule seems unfair. You..."
-            "Creating something just for fun":
-                "A rule seems unfair. You..."
-            "Learning something new or solving puzzles":
-                "A rule seems unfair. You..."
-            "Something spontaneous and unplanned":
-                "A rule seems unfair. You..."
-            "Spending time with family and friends":
-                "A rule seems unfair. You..."
-        menu:
-            "Rally people to change it":
-                "Pick the compliment you'd value most."
-            "Imagine a better system":
-                "Pick the compliment you'd value most."
-            "Figure out why it exists":
-                "Pick the compliment you'd value most."
-            "Quietly ignore it":
-                "Pick the compliment you'd value most."
-            "Check who it's hurting":
-                "Pick the compliment you'd value most."
-        menu:
-            "You inspire people.":
-                "Pick a superpower"
-            "You're so original.":
-                "Pick a superpower"
-            "You're really smart.":
-                "Pick a superpower"
-            "You're fearless.":
-                "Pick a superpower"
-            "You're so loyal.":
-                "Pick a superpower"
-        menu:
-            "Mind control":
-                "Everything goes wrong right before a deadline."
-            "Shapeshifting":
-                "Everything goes wrong right before a deadline."
-            "Time freeze":
-                "Everything goes wrong right before a deadline."
-            "Teleportation":
-                "Everything goes wrong right before a deadline."
-            "Healing":
-                "Everything goes wrong right before a deadline."
-        menu:
-            "Rally the team and reassign tasks":
-                "You reach the end of the test!"
-            "Find a creative workaround":
-                "You reach the end of the test!"
-            "Calmly work out what's fixable":
-                "You reach the end of the test!"
-            "Break the plan and improvise":
-                "You reach the end of the test!"
-            "Keep morale up and help where needed":
-                "You reach the end of the test!"
-
-
+ 
     elif club == "speech":
     elif club == "community service":
     
+label personality_test:
+    "Miss Kip takes you over to the personality test room. This is feeling a bit too much like scientology."
+    "Okay, Just fill out the form. In the meantime I will get otis done and get your account setup."
+    "She leaves the small room and closes the door."
+    "The walls are painted green and the floors are wooden."
+    "You begin to fill out the form"
+    "Your group has a big project. What do you do?"
+    menu:
+        "Take charge and assign jobs":
+            "Ideal weekend"
+        "Pitch an ambitious idea":
+            "Ideal weekend"
+        "Research the best approach":
+            "Ideal weekend"
+        "Do your part your own way":
+            "Ideal weekend"
+        "Check everyone's okay and has what they need":
+            "Ideal weekend"
+    menu:
+        "Organising a big hangout":
+            "A rule seems unfair. You..."
+        "Creating something just for fun":
+            "A rule seems unfair. You..."
+        "Learning something new or solving puzzles":
+            "A rule seems unfair. You..."
+        "Something spontaneous and unplanned":
+            "A rule seems unfair. You..."
+        "Spending time with family and friends":
+            "A rule seems unfair. You..."
+    menu:
+        "Rally people to change it":
+            "Pick the compliment you'd value most."
+        "Imagine a better system":
+            "Pick the compliment you'd value most."
+        "Figure out why it exists":
+            "Pick the compliment you'd value most."
+        "Quietly ignore it":
+            "Pick the compliment you'd value most."
+        "Check who it's hurting":
+            "Pick the compliment you'd value most."
+    menu:
+        "You inspire people.":
+            "Pick a superpower"
+        "You're so original.":
+            "Pick a superpower"
+        "You're really smart.":
+            "Pick a superpower"
+        "You're fearless.":
+            "Pick a superpower"
+        "You're so loyal.":
+            "Pick a superpower"
+    menu:
+        "Mind control":
+            "Everything goes wrong right before a deadline."
+        "Shapeshifting":
+            "Everything goes wrong right before a deadline."
+        "Time freeze":
+            "Everything goes wrong right before a deadline."
+        "Teleportation":
+            "Everything goes wrong right before a deadline."
+        "Healing":
+            "Everything goes wrong right before a deadline."
+    menu:
+        "Rally the team and reassign tasks":
+            "You reach the end of the test!"
+        "Find a creative workaround":
+            "You reach the end of the test!"
+        "Calmly work out what's fixable":
+            "You reach the end of the test!"
+        "Break the plan and improvise":
+            "You reach the end of the test!"
+        "Keep morale up and help where needed":
+            "You reach the end of the test!"
+    "You walk outside of the room, and Miss Kip is back at her desk, typing away."
+    k "All done?"
+    j "yes."
+    k ""
     return
+
+#AGH MY CODE IS SO MESSY BRO
