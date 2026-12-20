@@ -31,7 +31,10 @@ https://hangryhotline.itch.io/spring-calls - Gui Pack
 I didn't use AI at all for this project. But I did reuse/copy-paste some AI code from a previous project: the character transforms that auto make them bigger when they say something, around 10 lines of code. I also used AI to give ideas for the personality test, but not in code.
 
 ## Gallery
-Images coming soon..
+<img width="1371" height="761" alt="Screenshot 2026-12-20 at 6 37 01 pm" src="https://github.com/user-attachments/assets/e2331d41-41ae-49fb-97dc-af3d87d3039b" />
+<img width="1221" height="661" alt="Screenshot 2026-12-20 at 6 37 13 pm" src="https://github.com/user-attachments/assets/d6bfcbc2-dbbd-40ee-9f58-bae2935b0319" />
+<img width="1259" height="684" alt="Screenshot 2026-12-20 at 6 37 40 pm" src="https://github.com/user-attachments/assets/62ab249b-de07-4fa1-aa8d-c28de101c707" />
+
 
 ## Notes
 Even though this is like the 10th VN I have made, the GUI is probably the most clunky and scrappy yet.
