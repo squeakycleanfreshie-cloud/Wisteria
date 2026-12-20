@@ -38,6 +38,7 @@ define m = Character("DS Margaret Brooks")
 define b = Character("Mr Brooks", callback=blip_callback)
 define bl = Character("Blake", callback=blip_callback)
 define r = Character("Ryan", callback=blip_callback)
+define k = Character("Miss Kip", callback=blip_callback)
 
 # image biggers
 image smp_hallway22_day2 = Transform("smp_hallway22_day2.png", size=(1920, 1080))
@@ -376,7 +377,7 @@ label investigate_menu:
                     o "You could.."
                     menu:
                         "Do the community service.":
-                            $ club = "service"
+                            $ club = "community service"
                             j "Agh. I guess I will do the community service."
                             o "Yes!"
                             j "Hey, but you gotta do the community service too! Your not getting off the hook."
@@ -386,7 +387,7 @@ label investigate_menu:
                             "You arrive at the dinner hall. Dinner is mac and cheese."
                             jump dinner_hall_1
                         "Fundraise":
-                            $ club = "money"
+                            $ club = "fundraising"
                             j "I'm gonna fundraise."
                             o "What?"
                             o "How are you gonna get that money!?"
@@ -545,7 +546,7 @@ label day_2:
         return
 
 label no_club:
-    "TODO: no club path"
+    # TODO: FIX CLUB PATH!
     return
 
 label club:
@@ -556,6 +557,93 @@ label club:
     "And members were always too showy, with the pins on their blazers, always called over to the office to do some sort of task"
     "But you gotta do this. Mainly to make otis happy, but you gotta do this."
     "So your going to enjoy this [club]"
+    j "Hello!"
+    k "Hello. Are you interested in joining the Solctice Socciety?"
+    j "Yes, both of us."
+    k "and what is your intended method of joining? You can only join once per year."
+    j "I was thinking [club]."
+    o "And I was going to do the community service."
+    if club == "fundraising":
+        k "Okay, Let me get you sorted with your student account. You will be required to do a manditory personality test before you fundrasing."
+        j "How much will I have to fundraise?"
+        k "Just over 100,000 to beat 5th place."
+        "It's a lot, but at least its not as much as you thought."
+        j "Okay"
+        "Miss Kip takes you over to the personality test room. This is feeling a bit too much like scientology."
+        "Okay, Just fill out the form. In the meantime I will get otis done and get your account setup."
+        "She leaves the small room and closes the door."
+        "The walls are painted green and the floors are wooden."
+        "You begin to fill out the form"
+        "Your group has a big project. What do you do?"
+        menu:
+            "Take charge and assign jobs":
+                "Ideal weekend"
+            "Pitch an ambitious idea":
+                "Ideal weekend"
+            "Research the best approach":
+                "Ideal weekend"
+            "Do your part your own way":
+                "Ideal weekend"
+            "Check everyone's okay and has what they need":
+                "Ideal weekend"
+        menu:
+            "Organising a big hangout":
+                "A rule seems unfair. You..."
+            "Creating something just for fun":
+                "A rule seems unfair. You..."
+            "Learning something new or solving puzzles":
+                "A rule seems unfair. You..."
+            "Something spontaneous and unplanned":
+                "A rule seems unfair. You..."
+            "Spending time with family and friends":
+                "A rule seems unfair. You..."
+        menu:
+            "Rally people to change it":
+                "Pick the compliment you'd value most."
+            "Imagine a better system":
+                "Pick the compliment you'd value most."
+            "Figure out why it exists":
+                "Pick the compliment you'd value most."
+            "Quietly ignore it":
+                "Pick the compliment you'd value most."
+            "Check who it's hurting":
+                "Pick the compliment you'd value most."
+        menu:
+            "You inspire people.":
+                "Pick a superpower"
+            "You're so original.":
+                "Pick a superpower"
+            "You're really smart.":
+                "Pick a superpower"
+            "You're fearless.":
+                "Pick a superpower"
+            "You're so loyal.":
+                "Pick a superpower"
+        menu:
+            "Mind control":
+                "Everything goes wrong right before a deadline."
+            "Shapeshifting":
+                "Everything goes wrong right before a deadline."
+            "Time freeze":
+                "Everything goes wrong right before a deadline."
+            "Teleportation":
+                "Everything goes wrong right before a deadline."
+            "Healing":
+                "Everything goes wrong right before a deadline."
+        menu:
+            "Rally the team and reassign tasks":
+                "You reach the end of the test!"
+            "Find a creative workaround":
+                "You reach the end of the test!"
+            "Calmly work out what's fixable":
+                "You reach the end of the test!"
+            "Break the plan and improvise":
+                "You reach the end of the test!"
+            "Keep morale up and help where needed":
+                "You reach the end of the test!"
 
 
+    elif club == "speech":
+    elif club == "community service":
+    
     return

@@ -28,7 +28,7 @@ https://sutemo.itch.io/male-character-sprite-for-visual-novel - Characters \
 https://hangryhotline.itch.io/spring-calls - Gui Pack 
 
 ## Ai Decleration
-I didn't use AI at all for this project. But I did reuse/copy-paste some AI code from a previous project: the character transforms that auto make them bigger when they say something, around 10 lines of code.
+I didn't use AI at all for this project. But I did reuse/copy-paste some AI code from a previous project: the character transforms that auto make them bigger when they say something, around 10 lines of code. I also used AI to give ideas for the personality test, but not in code.
 
 ## Gallery
 Images coming soon..
