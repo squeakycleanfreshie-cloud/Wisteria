@@ -569,9 +569,31 @@ label club:
         k "Just over 100,000 to beat 5th place."
         "It's a lot, but at least its not as much as you thought."
         j "Okay"
- 
+        jump personality_test
     elif club == "speech":
+        k "So, what was your name again?"
+        j "Jordan."
+        k "So Jordan, for the speech, you will have to do a 3 minute speech. Only 1 person is chosen among however many people apply each time"
+        k "Applications happen once A year, and the next one is in...2 weeks!"
+        k "You will have to do a personality test"
+        j "Okay, great!"
+        jump personality_test
     elif club == "community service":
+        k "So, what was your name again?"
+        j "Jordan."
+        k "So, Jordan you are required to do 300h of community service."
+        k "Do you have any preferences where you want to work?"
+        menu:
+            "The fitness center":
+                j "The fitness center."
+            "The library":
+                j "The Library, maybe"
+            "The teachers":
+                j "Can I help out the teachers?"
+        k "I'll put that in and see what I can do"
+        k "You will be required to do the personality test, but after that I can get you started ASAP"
+        j "Great!" 
+        jump personality_test
     
 label personality_test:
     "Miss Kip takes you over to the personality test room. This is feeling a bit too much like scientology."
@@ -649,7 +671,11 @@ label personality_test:
     "You walk outside of the room, and Miss Kip is back at her desk, typing away."
     k "All done?"
     j "yes."
-    k ""
+    k "Amazing! You will recive a few letters that probably just arrived in the mailroom, so you might want to go over their now!"
+    j "I'm just going to wait for otis."
+    k "Thats fine!"
+    "You wait 5 minutes before otis comes out of the room."
+    "You and him go to the mailroom together"
     return
 
 #AGH MY CODE IS SO MESSY BRO
