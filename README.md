@@ -27,6 +27,8 @@ https://potat0master.itch.io/free-visual-novel-backgrounds-school-mini-pack-2 - 
 https://sutemo.itch.io/male-character-sprite-for-visual-novel - Characters \
 https://hangryhotline.itch.io/spring-calls - Gui Pack 
 
+Also I 'stole' just turn it on and make something......
+
 ## Ai Decleration
 I didn't use AI at all for this project. But I did reuse/copy-paste some AI code from a previous project: the character transforms that auto make them bigger when they say something, around 10 lines of code. I also used AI to give ideas for the personality test, but not in code.
 
