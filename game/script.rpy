@@ -622,6 +622,8 @@ label club:
     
 label personality_test:
     hide boy2
+    scene testing_room with fade
+    show boy1 at left, quiet
     "Miss Kip takes you over to the personality test room. This is feeling a bit too much like scientology."
     "Okay, Just fill out the form. In the meantime I will get otis done and get your account setup."
     "She leaves the small room and closes the door."
@@ -694,6 +696,8 @@ label personality_test:
             "You reach the end of the test!"
         "Keep morale up and help where needed":
             "You reach the end of the test!"
+    scene ss with fade
+    show boy1 at left, quiet
     "You walk outside of the room, and Miss Kip is back at her desk, typing away."
     k "All done?"
     j "yes."
