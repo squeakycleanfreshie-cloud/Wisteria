@@ -9,7 +9,7 @@
 - Exiting Gameplay
 
 ## How to play
-Play at the itch.io page here: 
+Play at the itch.io page here: https://remymorea.itch.io/wisteria
 Click to advance to the next line of dialog. The web build works, but isn't ideal and a bit buggy. But have fun while playing
 
 ## What I learned
