@@ -2,7 +2,6 @@
 10 Years ago, a student was murdered at Ashcombe College. Nobody ever found the murderer, and eventually police gave up, until a letter arrives adressed to you, signed by the victim. peice together evidence, interveiw people and solve the murder with your freinds.
 
 ## Features
-- Interrogtion of Characters
 - Character Art
 - 3D Background Art
 - Captivating Dialog
