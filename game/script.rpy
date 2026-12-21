@@ -421,7 +421,7 @@ label investigate_menu:
                             "You arrive at the dinner hall. Dinner is mac and cheese."
                             jump dinner_hall_1
                         "Do none":
-                            $ club = "none"
+                            $ club = "community service"
                             j "none. I don't want to join this socciety."
                             j "We can solve this without being apart of it."
                             o "Please."
@@ -539,7 +539,7 @@ label day_2:
                 j "Your gonna do this if I do this."
                 o "Fine that fair, I guess"
             "Do none":
-                $ club = "none"
+                $ club = "community service"
                 j "none. I don't want to join this socciety."
                 j "We can solve this without being apart of it."
                 o "Please."
@@ -591,7 +591,7 @@ label club:
     if club == "fundraising":
         k "Okay, Let me get you sorted with your student account. You will be required to do a manditory personality test before you fundrasing."
         j "How much will I have to fundraise?"
-        k "Just over 100,000 to beat 5th place."
+        k "Just over 30,000 to beat 5th place."
         "It's a lot, but at least its not as much as you thought."
         j "Okay"
         jump personality_test
@@ -610,10 +610,13 @@ label club:
         k "Do you have any preferences where you want to work?"
         menu:
             "The fitness center":
+                $ volunteering = "fitness"
                 j "The fitness center."
             "The library":
+                $ volunteering = "library"
                 j "The Library, maybe"
             "The teachers":
+                $ volunteering = "teachers"
                 j "Can I help out the teachers?"
         k "I'll put that in and see what I can do"
         k "You will be required to do the personality test, but after that I can get you started ASAP"
@@ -853,9 +856,65 @@ label mail_room:
         j "Hi."
         o "Byeee Dad."
         "You both hang up the phone, and look up at eachother."
+        j "WHAT?"
+        o "That was crazy!"
+        j "Yeah."
+        o "I can't belive it."
+        j "Theres that lead we were looking for."
+        o "yeah."
+        jump post_finding_letter
     else:
         jump post_finding_letter
 
 label post_finding_letter:
+    o "I think we should just make a solid plan of what we are going to work on."
+    j "Okay, Sound good."
+    "You open a google doc, and upload a photo of the pinboard in your room."
+    "You also write down all the leads you have, and goals."
+    o "I forgot, we should also log into the portal!"
+    j "I guess"
+    if club == "community service":
+        "you login to the portal."
+        "the portal is very clean, and designed well."
+        "It reads:"
+        "{i}Congratulations, Jordan on your interest in Joining the Socltice Socciety.{/i}"
+        "{i}This role is important, and vital to the school.{/i}"
+        "{i}Members are treated with utmost respect and priority.{/i}"
+        "{i}You have chosen to do community service{/i}"
+        "{i}Please Click Below, to start.{/i}"
+        "You click below."
+        "You are greeted with a calender"
+        "{i}You have been placed to help the [volunteering]{/i}"
+        "{i}Please select your scedule. To reach the goal before the deadline, you will be required to complete 4 hours a day.{/i}"
+        "{i}You can either choose morning or afternoon shifts.{/i}"
+        menu:
+            "Morning":
+                $ volunterring_hour = "m"
+                "You click morning. 5-9AM, daily. and 5AM-1PM on weekends."
+                "{i}It will take you 3 weeks to reach your goal. If you miss a shift, you will have to start again in a years time.{/i}"
+                "{i}Their are {b}no exeptions{/b} to this rule{/i}"
+                j "wow, so strict"
+                "Your first shift starts tommorow morning. You set an alarm."
+                j "Otis, what did you pick, I chose morning"
+                o "same"
+            "Afternoon":
+                $ volunterring_hour = "m"
+                "You click Afternoon. 4-8PM, daily. and 1-8PM on weekends."
+                "{i}It will take you 3 weeks to reach your goal. If you miss a shift, you will have to start again in a years time.{/i}"
+                "{i}Their are {b}no exeptions{/b} to this rule{/i}"
+                j "wow, so strict"
+                "Your first shift starts tommorow afternoon. You set an alarm."
+                j "Otis, what did you pick, I chose afternoon"
+                o "same"
+        scene bg black
+        # sloppy slow down but you cant skips it bc I hate the audience /j 
+        "{cps=10}.........{/cps}" (interact=False, what_slow_abortable=False)
+        $ renpy.pause(2.0, hard=True)
+        "{cps=10}3 Months Later{/cps}" (interact=False, what_slow_abortable=False)
+        $ renpy.pause(2.5, hard=True)
+
+
+    elif club == "fundraising":
+    elif club == "speech":
     return
 #AGH MY CODE IS SO MESSY BRO
