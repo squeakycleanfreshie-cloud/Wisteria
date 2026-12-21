@@ -48,6 +48,7 @@ image bedroom = Transform("bedroom.png", size=(1920, 1080))
 image ss = Transform("ss.png", size=(1920, 1080))
 image testing_room = Transform("testing_room.png", size=(1920, 1080))
 image schoolmap_old = Transform("schoolmap_old.jpg", size=(1920, 1080))
+image dining_hall = Transform("dining_hall.png", size=(1920, 1080))
 
 default looked = set()
 default left_otis = False
@@ -430,6 +431,9 @@ label investigate_menu:
                             "You arrive at the dinner hall. Dinner is mac and cheese. but something feels salty between you and otis."
                             jump dinner_hall_1
 label dinner_hall_1:
+    scene dining_hall with fade
+    show boy1 at left, quiet
+    show boy2 at right, quiet
     "You walk to the line, scan your student card and get served mac and cheese, tomato soup, hot custard and some cordial."
     "It tastes like it does every day. Not bad, but not great."
     "You then walk home with Otis, watch some TV and go to bed."
