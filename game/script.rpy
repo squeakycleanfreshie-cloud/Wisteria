@@ -45,6 +45,8 @@ image smp_hallway22_day2 = Transform("smp_hallway22_day2.png", size=(1920, 1080)
 image smp2_sp1_day3 = Transform("smp2_sp1_day3.png", size=(1920, 1080))
 image bg black = Transform("black.png", size=(1920, 1080))
 image bedroom = Transform("bedroom.png", size=(1920, 1080))
+image ss = Transform("ss.png", size=(1920, 1080))
+image testing_room = Transform("testing_room.png", size=(1920, 1080))
 
 default looked = set()
 default left_otis = False
@@ -149,6 +151,9 @@ label start:
     j "Okay good."
     "Mr Brooks dismisses the class, and your other classes go as usual."
     "You meet Otis at the end of the day."
+    scene smp_hallway22_day2 with fade
+    show boy1 at left, quiet
+    show boy2 at right, quiet
     j "Hey."
     o "Hi."
     j "Mr Brooks reaction to us finding about the murder was pretty weird, no?"
@@ -157,7 +162,7 @@ label start:
     o "sounds good, I have got french lessons in an hour but I can still go."
     "You walk down to the off campus fitness center."
     "The fitness center is 10 minute walk."
-    scene smp2_sp1_day3
+    scene smp2_sp1_day3 with fade
     show boy1 at left, quiet
     show boy2 at right, quiet
     # implement map animation here when you have the time bro
@@ -194,7 +199,7 @@ label investigate_menu:
             j "Great. See you."
             hide boy2
             "You walk over to the student residences, into your room."
-            scene bedroom
+            scene bedroom with fade
             show boy1 at left, quiet
             "You share your room with Otis. The only bad thing about having otis as a roommate is that he gets angry at you whenever you leave things messy"
             "So you try to make sure to clean up, for him so he doesn't get angry when you get home."
@@ -205,6 +210,8 @@ label investigate_menu:
             menu:
                 "Go over there to test your theory":
                     $ left_otis = True
+                    scene smp2_sp1_day3 with fade
+                    show boy1 at left, quiet
                     "You walk over to the South Block and look around."
                     "The veiw of the pool is clear, and you can hear boys shouting on the swimming team"
                     "Maybe someone was home on the morning of the murder"
@@ -243,6 +250,7 @@ label investigate_menu:
                             bl "Wow. I would talk to you more, but I have to go to swim training."
                             "You decide not to tell him about where the murder was."
                             j "Bye!"
+                            hide boy3
                             "You walk back home and make yourself some microwave dinner."
                             "You don't really feel like going to the dining hall tonight."
                             "Otis comes back home"
@@ -253,6 +261,7 @@ label investigate_menu:
                             bl "I would talk to you more, but I have to go to swim training."
                             j "Bye!"
                             bl "Bye."
+                            hide boy3
                             "You walk back home and make yourself some microwave dinner."
                             "You don't really feel like going to the dining hall tonight."
                             "Otis comes back home"
@@ -266,6 +275,7 @@ label investigate_menu:
                             bl "I don't know what your up to, but I smell something fishy."
                             bl "I gotta go though. See ya."
                             j "Bye."
+                            hide boy3
                             "That was close."
                             "You walk back home and make yourself some microwave dinner."
                             "You don't really feel like going to the dining hall tonight."
@@ -293,6 +303,9 @@ label investigate_menu:
                     j "Your going to have so much fun!"
                     o "Yeah I'm really exited."
                     j "lets go get dinner."
+                    scene smp_hallway22_day2 with fade
+                    show boy1 at left, quiet
+                    show boy2 at right, quiet
                     "You and Otis walk over to the dining hall."
                     j "I noticed something when I setup the pinboard."
                     o "I saw you set that up. Good job."
@@ -422,7 +435,7 @@ label dinner_hall_1:
     jump day_2
 
 label otis_comes_back:
-    scene bedroom
+    scene bedroom with fade
     show boy1 at left, quiet
     show boy2 at right, quiet
     j "Otis!"
@@ -444,7 +457,9 @@ label otis_comes_back:
     jump day_2
 
 label day_2:
-    scene bedroom
+    scene bedroom with fade
+    show boy1 at left, quiet
+    show boy2 at right, quiet
     "Your eyes slowly open as the sun shines in them."
     o "Good Morning Jordan!"
     j "Good Morning..."
@@ -460,6 +475,8 @@ label day_2:
     "...."
     $ preferences.text_cps = 50
     scene bedroom
+    show boy1 at left, quiet
+    show boy2 at right, quiet
     "You wake up again, feeling more refreshed than before."
     j "Good Morning, Again."
     "You hop out of bed."
@@ -547,9 +564,17 @@ label day_2:
 
 label no_club:
     # TODO: FIX CLUB PATH!
-    return
+    scene black with fade
+    o "Can we quickly go to the mail room? I think my parents sent me a letter"
+    j "Sure"
+    "You walk over to the mail room."
+    jump mail_room
+
 
 label club:
+    scene ss with fade
+    show boy1 at left, quiet
+    show boy2 at right, quiet
     "You and otis walk over to the solcitce office."
     "You have never been in here"
     "You never really had the desire to be in to socciety."
@@ -596,6 +621,7 @@ label club:
         jump personality_test
     
 label personality_test:
+    hide boy2
     "Miss Kip takes you over to the personality test room. This is feeling a bit too much like scientology."
     "Okay, Just fill out the form. In the meantime I will get otis done and get your account setup."
     "She leaves the small room and closes the door."
@@ -675,6 +701,7 @@ label personality_test:
     j "I'm just going to wait for otis."
     k "Thats fine!"
     "You wait 5 minutes before otis comes out of the room."
+    show boy2 at right, quiet
     "You and him go to the mailroom together"
     j "That personality test was a bit cultish"
     o "What do you mean?"
@@ -683,16 +710,37 @@ label personality_test:
     j "Its a cult, but to get you in, they make you do a personality test."
     o "Come on Jordan, It's just a personality test"
     j "I mean I guess."
+    jump mail_room
+
+label mail_room:
+    scene smp_hallway22_day2 with fade
+    show boy1 at left, quiet
+    show boy2 at right, quiet
     "You arrive at the post room. Everyone in the whole school has their own post box."
     "You use your key to open your post box."
     "There are 3 letters in the box, one from your parents, one from the school, and one has no sender marked."
     "You open the one from the school first."
     "It reads:"
-    "{i}Dear Jordan Ring, We are pleased to see your intrest in applying for the Solctice Socciety{/i}"
-    "{i}We see you have chosen the route of [club]{/i}"
-    "{i}Please login to the student portal and through that you will be directed to the Soccietys Portal{/i}"
-    "{i}From their you will recive further instructions on how to achive your selected path{/i}"
-    "You close the letter. You know the weeks to come will be hard. But at least the socciety has other benefits, other than just being able to solve a murder"
+    if club == "none":
+        "{i}Dear Jordan Ring, We are pleased to see your intrest in applying for the Solctice Socciety{/i}"
+        "{i}Please login to the student portal and through that you will be directed to the Soccietys Portal{/i}"
+        "{i}From their you will recive further instructions on how to achive your selected path{/i}"
+        "You close the letter, filled with rage and run over to otis."
+        j "You signed me up!"
+        o "What?"
+        j "You signed me up for the solctice socciety. I told you, I didn't want to join!"
+        o "I'm sorry. It is the next best thing for the investigation."
+        o "And it will be fun."
+        o "Please?"
+        j "Fine! But now you owe me!"
+        "You walk away, still upset. You don't know why you folded so quickly."
+    else:
+        "{i}Dear Jordan Ring, We are pleased to see your intrest in applying for the Solctice Socciety{/i}"
+        "{i}We see you have chosen the route of [club]{/i}"
+        "{i}Please login to the student portal and through that you will be directed to the Soccietys Portal{/i}"
+        "{i}From their you will recive further instructions on how to achive your selected path{/i}"
+        "You close the letter. You know the weeks to come will be hard. But at least the socciety has other benefits, other than just being able to solve a murder"
+    
     "You open the letter from your family."
     "It reads:"
     "{i}Hey Jordan, Hope all is well.{/i}"
@@ -744,6 +792,9 @@ label personality_test:
     o "Yeah. Stuck, trying to get a lead."
     j "I think we should just go back to our room, and organise all of the notes on our pinboard."
     o "Sounds good."
+    scene bedroom with fade
+    show boy1 at left, quiet
+    show boy2 at right, quiet
     "You go back home, and write down some notes."
     if left_otis == True:
         o "How old would the students be now, who went to school back then?"
@@ -792,14 +843,15 @@ label personality_test:
         r "So if the school finds out you know, you might even be expelled."
         o "Thanks dad. I will be careful."
         r "Good Bye."
-        r "One more thing, if you need somewhere to investigate, I would try to become apart of the Schools Solctice Socciety."
-        r "They know stuff."
-        o "Thanks."
-        "Say Hi to Jordan for me to!"
+        r "Also, one more thing. say Hi to Jordan for me to!"
         o "He is with me!"
         r "Hi Jordan."
         j "Hi."
         o "Byeee Dad."
-     
-return
+        "You both hang up the phone, and look up at eachother."
+    else:
+        jump post_finding_letter
+
+label post_finding_letter:
+    return
 #AGH MY CODE IS SO MESSY BRO
